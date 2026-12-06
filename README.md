@@ -1,5 +1,15 @@
 # ftree
 
+> **Moved.** `ftree` now lives in
+> [walkerh/fsbrowse](https://github.com/walkerh/fsbrowse) as a package entry
+> point, alongside `fsb`, a localhost file browser that shares its hide and
+> stub rules. Install it with
+> `uv tool install git+https://github.com/walkerh/fsbrowse`.
+>
+> This repo's full history continues there; the last standalone version is
+> tagged [`ftree-final`](https://github.com/walkerh/fsbrowse/tree/ftree-final).
+> This repo is archived and will not be updated.
+
 A lightweight directory tree utility that displays file permissions, sizes, and ownership in the terminal.
 
 ## Features
